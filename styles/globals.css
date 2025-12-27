@@ -1,0 +1,52 @@
+/* ./styles/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Eina";
+  src: url("/fonts/Eina.otf");
+}
+
+
+@font-face {
+  font-family: "Eina Light";
+  src: url("/fonts/Eina-Light.otf");
+}
+
+@font-face {
+  font-family: "Eina SemiBold";
+  src: url("/fonts/Eina-SemiBold.otf");
+}
+
+@layer base {
+  p, h1, h2, h3, h4, h5 {
+    color: rgba(0, 0, 0, .8);
+    font-family: Eina;
+  }
+  
+  .dark body {
+    background-color: #1a202c;
+    color: #e2e8f0;
+  }
+  
+  .dark p, .dark h1, .dark h2, .dark h3, .dark h4, .dark h5 {
+    color: #e2e8f0;
+  }
+
+  .dark .bg-white {
+    background-color: #2d3748;
+  }
+
+  .dark .text-gray-600 {
+    color: #cbd5e0;
+  }
+  
+   .dark .text-gray-700 {
+    color: #a0aec0;
+  }
+}
+
+.Toastify__progress-bar--default {
+  background: #89bdf9 !important;
+}
